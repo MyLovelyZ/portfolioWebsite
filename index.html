@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio website Muntazier Zahirudin Halim - Web Developer & Programmer. Menampilkan proyek-proyek web development dan profil profesional."
+    />
+    <title>Muntazier Zahirudin Halim | Web Developer Portfolio</title>
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="header-container">
+        <div class="logo">
+          <span class="logo-bracket">&lt;</span>MZ<span class="logo-bracket">/&gt;</span>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav class="main-nav" id="main-nav" aria-label="Navigasi Utama">
+          <ul class="nav-list">
+            <li><a href="#beranda" class="nav-link active" id="nav-beranda">Beranda</a></li>
+            <li><a href="#tentang" class="nav-link" id="nav-tentang">Tentang</a></li>
+            <li><a href="#proyek" class="nav-link" id="nav-proyek">Proyek</a></li>
+            <li><a href="#keahlian" class="nav-link" id="nav-keahlian">Keahlian</a></li>
+            <li><a href="#kontak" class="nav-link" id="nav-kontak">Kontak</a></li>
+            <li>
+              <a
+                href="https://www.dicoding.com/users/mzahir"
+                class="nav-link nav-dicoding"
+                id="nav-dicoding"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Dicoding Profile</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+      <!-- HERO SECTION -->
+      <section class="hero-section" id="beranda">
+        <div class="hero-content">
+          <p class="hero-greeting">Halo, perkenalkan saya</p>
+          <h1 class="hero-name">Muntazier Zahirudin Halim</h1>
+          <p class="hero-title">
+            <span class="typed-text" id="typed-text"></span><span class="cursor">|</span>
+          </p>
+          <p class="hero-description">
+            Seorang programmer yang bersemangat dalam membangun aplikasi web yang indah, fungsional,
+            dan memberikan pengalaman terbaik bagi pengguna.
+          </p>
+          <div class="hero-actions">
+            <a href="#proyek" class="btn btn-primary" id="btn-lihat-proyek">Lihat Proyek</a>
+            <a href="#kontak" class="btn btn-outline" id="btn-hubungi">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-code-card">
+            <div class="code-card-header">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="code-filename">portfolio.js</span>
+            </div>
+            <pre class="code-card-body"><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-key">name</span>: <span class="code-string">"Muntazier Zahirudin Halim"</span>,
+  <span class="code-key">role</span>: <span class="code-string">"Web Developer"</span>,
+  <span class="code-key">skills</span>: [
+    <span class="code-string">"HTML"</span>, <span class="code-string">"CSS"</span>,
+    <span class="code-string">"JavaScript"</span>,
+    <span class="code-string">"React"</span>, <span class="code-string">"Node.js"</span>
+  ],
+  <span class="code-key">passion</span>: <span class="code-string">"Building awesome apps"</span>,
+  <span class="code-key">available</span>: <span class="code-bool">true</span>
+};</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- TENTANG SECTION -->
+      <section class="about-section" id="tentang">
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Tentang Saya</h2>
+            <p class="section-subtitle">Mengenal lebih dekat siapa saya</p>
+          </div>
+
+          <div class="about-layout">
+            <!-- ARTICLE - Main about content -->
+            <article class="about-article" id="about-article">
+              <h3>Perjalanan Saya Sebagai Developer</h3>
+              <p>
+                Saya adalah seorang <strong>Web Developer</strong> yang memiliki semangat tinggi
+                dalam dunia pemrograman. Perjalanan saya dimulai dari rasa penasaran tentang
+                bagaimana sebuah website bisa bekerja, dan sejak saat itu saya tidak pernah berhenti
+                belajar.
+              </p>
+              <p>
+                Dengan pengalaman lebih dari 2 tahun dalam pengembangan web, saya telah membangun
+                berbagai jenis aplikasi mulai dari website sederhana hingga aplikasi web yang
+                kompleks. Saya percaya bahwa kode yang baik bukan hanya yang berfungsi, tetapi juga
+                yang mudah dibaca dan dipelihara.
+              </p>
+              <p>
+                Saat ini saya sedang aktif belajar melalui platform
+                <a
+                  href="https://www.dicoding.com/users/mzahir"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-link"
+                  >Dicoding</a
+                >
+                untuk terus mengasah kemampuan dan mendapatkan sertifikasi resmi di bidang
+                pemrograman web.
+              </p>
+
+              <div class="about-stats">
+                <div class="stat-item" id="stat-proyek">
+                  <span class="stat-number">20+</span>
+                  <span class="stat-label">Proyek Selesai</span>
+                </div>
+                <div class="stat-item" id="stat-pengalaman">
+                  <span class="stat-number">2+</span>
+                  <span class="stat-label">Tahun Pengalaman</span>
+                </div>
+                <div class="stat-item" id="stat-sertifikat">
+                  <span class="stat-number">5+</span>
+                  <span class="stat-label">Sertifikat</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- ASIDE - Profile photo and biodata -->
+            <aside class="profile-aside" id="profile-aside" aria-label="Profil Singkat">
+              <div class="profile-card">
+                <div class="profile-photo-wrapper">
+                  <img
+                    src="images/profile.png"
+                    alt="Foto profil Muntazier Zahirudin Halim, seorang web developer"
+                    class="profile-photo"
+                    id="profile-photo"
+                  />
+                  <div class="profile-status">
+                    <span class="status-dot"></span>
+                    <span>Tersedia untuk kerja</span>
+                  </div>
+                </div>
+
+                <div class="profile-info">
+                  <h3 class="profile-name">Muntazier Zahirudin Halim</h3>
+                  <p class="profile-role">Web Developer</p>
+
+                  <ul class="profile-biodata" id="profile-biodata">
+                    <li class="biodata-item">
+                      <span class="biodata-icon">📍</span>
+                      <span>Bandung, Jawa Barat</span>
+                    </li>
+                    <li class="biodata-item">
+                      <span class="biodata-icon">🎓</span>
+                      <span>Informatika, Universitas XYZ</span>
+                    </li>
+                    <li class="biodata-item">
+                      <span class="biodata-icon">📧</span>
+                      <span>zahir@email.com</span>
+                    </li>
+                    <li class="biodata-item">
+                      <span class="biodata-icon">🌐</span>
+                      <span>Open to Remote Work</span>
+                    </li>
+                  </ul>
+
+                  <a
+                    href="https://www.dicoding.com/users/mzahir"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-full"
+                    id="btn-dicoding-profile"
+                    >Lihat Profil Dicoding</a
+                  >
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROYEK SECTION -->
+      <section class="projects-section" id="proyek">
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Proyek Saya</h2>
+            <p class="section-subtitle">Beberapa karya yang telah saya bangun</p>
+          </div>
+
+          <div class="project-filters" id="project-filters" role="group" aria-label="Filter proyek">
+            <button class="filter-btn active" data-filter="all" id="filter-all">Semua</button>
+            <button class="filter-btn" data-filter="web" id="filter-web">Web App</button>
+            <button class="filter-btn" data-filter="mobile" id="filter-mobile">Mobile</button>
+            <button class="filter-btn" data-filter="ui" id="filter-ui">UI/UX</button>
+          </div>
+
+          <div class="projects-grid" id="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card" data-category="web" id="project-ecommerce">
+              <div class="project-image-wrapper">
+                <img
+                  src="images/project-ecommerce.png"
+                  alt="Screenshot aplikasi e-commerce ShopEasy yang menampilkan halaman produk dan keranjang belanja"
+                  class="project-image"
+                />
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a href="#" class="project-link" id="link-ecommerce-demo" aria-label="Demo proyek ShopEasy">Demo</a>
+                    <a href="#" class="project-link" id="link-ecommerce-code" aria-label="Kode sumber proyek ShopEasy">GitHub</a>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-category-badge">Web App</div>
+                <h3 class="project-title">ShopEasy - E-Commerce Platform</h3>
+                <p class="project-description">
+                  Platform e-commerce modern dengan fitur keranjang belanja, filter produk, dan
+                  integrasi payment gateway. Dibangun dengan HTML, CSS, JavaScript, dan Node.js.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Node.js</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card" data-category="mobile" id="project-banking">
+              <div class="project-image-wrapper">
+                <img
+                  src="images/project-banking.png"
+                  alt="Screenshot aplikasi mobile banking FinTrack yang menampilkan dashboard saldo dan transaksi"
+                  class="project-image"
+                />
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a href="#" class="project-link" id="link-banking-demo" aria-label="Demo proyek FinTrack">Demo</a>
+                    <a href="#" class="project-link" id="link-banking-code" aria-label="Kode sumber proyek FinTrack">GitHub</a>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-category-badge">Mobile</div>
+                <h3 class="project-title">FinTrack - Mobile Banking App</h3>
+                <p class="project-description">
+                  Aplikasi mobile banking dengan fitur pelacakan pengeluaran, transfer antar rekening,
+                  dan laporan keuangan bulanan secara visual.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">React Native</span>
+                  <span class="tag">Firebase</span>
+                  <span class="tag">Chart.js</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card" data-category="web" id="project-weather">
+              <div class="project-image-wrapper">
+                <img
+                  src="images/project-weather.png"
+                  alt="Screenshot aplikasi cuaca WeatherNow yang menampilkan prakiraan cuaca dan suhu harian"
+                  class="project-image"
+                />
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a href="#" class="project-link" id="link-weather-demo" aria-label="Demo proyek WeatherNow">Demo</a>
+                    <a href="#" class="project-link" id="link-weather-code" aria-label="Kode sumber proyek WeatherNow">GitHub</a>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-category-badge">Web App</div>
+                <h3 class="project-title">WeatherNow - Aplikasi Cuaca</h3>
+                <p class="project-description">
+                  Aplikasi cuaca real-time yang menampilkan prakiraan 7 hari, kelembaban, kecepatan
+                  angin, dan kondisi cuaca menggunakan OpenWeather API.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">REST API</span>
+                  <span class="tag">CSS</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card" data-category="ui" id="project-todo">
+              <div class="project-image-wrapper">
+                <img
+                  src="images/project-todo.png"
+                  alt="Screenshot aplikasi manajemen tugas TaskMate yang menampilkan daftar tugas dan progres penyelesaian"
+                  class="project-image"
+                />
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a href="#" class="project-link" id="link-todo-demo" aria-label="Demo proyek TaskMate">Demo</a>
+                    <a href="#" class="project-link" id="link-todo-code" aria-label="Kode sumber proyek TaskMate">GitHub</a>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-category-badge">UI/UX</div>
+                <h3 class="project-title">TaskMate - Task Manager</h3>
+                <p class="project-description">
+                  Aplikasi manajemen tugas produktivitas dengan fitur drag-and-drop, label prioritas,
+                  pengingat, dan sinkronisasi lintas perangkat.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- KEAHLIAN SECTION -->
+      <section class="skills-section" id="keahlian">
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Keahlian</h2>
+            <p class="section-subtitle">Teknologi dan tools yang saya kuasai</p>
+          </div>
+
+          <div class="skills-layout">
+            <article class="skills-article" id="skills-article">
+              <h3>Teknologi Utama</h3>
+              <div class="skill-bars" id="skill-bars">
+                <div class="skill-bar-item">
+                  <div class="skill-bar-header">
+                    <span class="skill-name">HTML & CSS</span>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" data-width="90" style="width: 0%"></div>
+                  </div>
+                </div>
+                <div class="skill-bar-item">
+                  <div class="skill-bar-header">
+                    <span class="skill-name">JavaScript</span>
+                    <span class="skill-percent">80%</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" data-width="80" style="width: 0%"></div>
+                  </div>
+                </div>
+                <div class="skill-bar-item">
+                  <div class="skill-bar-header">
+                    <span class="skill-name">React.js</span>
+                    <span class="skill-percent">75%</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" data-width="75" style="width: 0%"></div>
+                  </div>
+                </div>
+                <div class="skill-bar-item">
+                  <div class="skill-bar-header">
+                    <span class="skill-name">Node.js</span>
+                    <span class="skill-percent">70%</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" data-width="70" style="width: 0%"></div>
+                  </div>
+                </div>
+                <div class="skill-bar-item">
+                  <div class="skill-bar-header">
+                    <span class="skill-name">Git & GitHub</span>
+                    <span class="skill-percent">85%</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" data-width="85" style="width: 0%"></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <aside class="tools-aside" id="tools-aside" aria-label="Tools dan Teknologi Lainnya">
+              <h3>Tools & Lainnya</h3>
+              <div class="tools-grid" id="tools-grid">
+                <div class="tool-badge" id="tool-vscode">
+                  <span class="tool-icon">💻</span>
+                  <span>VS Code</span>
+                </div>
+                <div class="tool-badge" id="tool-figma">
+                  <span class="tool-icon">🎨</span>
+                  <span>Figma</span>
+                </div>
+                <div class="tool-badge" id="tool-git">
+                  <span class="tool-icon">🔧</span>
+                  <span>Git</span>
+                </div>
+                <div class="tool-badge" id="tool-npm">
+                  <span class="tool-icon">📦</span>
+                  <span>npm</span>
+                </div>
+                <div class="tool-badge" id="tool-postman">
+                  <span class="tool-icon">🚀</span>
+                  <span>Postman</span>
+                </div>
+                <div class="tool-badge" id="tool-mysql">
+                  <span class="tool-icon">🗄️</span>
+                  <span>MySQL</span>
+                </div>
+                <div class="tool-badge" id="tool-firebase">
+                  <span class="tool-icon">🔥</span>
+                  <span>Firebase</span>
+                </div>
+                <div class="tool-badge" id="tool-responsive">
+                  <span class="tool-icon">📱</span>
+                  <span>Responsive Design</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- KONTAK SECTION -->
+      <section class="contact-section" id="kontak">
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Kontak</h2>
+            <p class="section-subtitle">Mari terhubung dan berkolaborasi bersama</p>
+          </div>
+
+          <div class="contact-layout">
+            <article class="contact-article" id="contact-article">
+              <h3>Kirim Pesan</h3>
+              <p>
+                Apakah Anda memiliki proyek menarik atau ingin berkolaborasi? Jangan ragu untuk
+                menghubungi saya. Saya selalu terbuka untuk peluang baru!
+              </p>
+              <form class="contact-form" id="contact-form" novalidate>
+                <div class="form-group">
+                  <label for="input-nama">Nama Lengkap</label>
+                  <input
+                    type="text"
+                    id="input-nama"
+                    name="nama"
+                    placeholder="Masukkan nama Anda"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="input-email">Email</label>
+                  <input
+                    type="email"
+                    id="input-email"
+                    name="email"
+                    placeholder="Masukkan email Anda"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="input-pesan">Pesan</label>
+                  <textarea
+                    id="input-pesan"
+                    name="pesan"
+                    rows="5"
+                    placeholder="Tuliskan pesan Anda di sini..."
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full" id="btn-kirim">
+                  Kirim Pesan
+                </button>
+                <div class="form-message" id="form-message" role="alert" aria-live="polite"></div>
+              </form>
+            </article>
+
+            <aside class="contact-aside" id="contact-aside" aria-label="Informasi Kontak">
+              <h3>Informasi Kontak</h3>
+              <ul class="contact-info-list" id="contact-info-list">
+                <li class="contact-info-item" id="contact-email">
+                  <div class="contact-info-icon">📧</div>
+                  <div class="contact-info-detail">
+                    <strong>Email</strong>
+                    <span>zahir@email.com</span>
+                  </div>
+                </li>
+                <li class="contact-info-item" id="contact-location">
+                  <div class="contact-info-icon">📍</div>
+                  <div class="contact-info-detail">
+                    <strong>Lokasi</strong>
+                    <span>Bandung, Jawa Barat, Indonesia</span>
+                  </div>
+                </li>
+                <li class="contact-info-item" id="contact-dicoding">
+                  <div class="contact-info-icon">🎓</div>
+                  <div class="contact-info-detail">
+                    <strong>Dicoding</strong>
+                    <a
+                      href="https://www.dicoding.com/users/mzahir"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-link"
+                      >dicoding.com/users/mzahir</a
+                    >
+                  </div>
+                </li>
+                <li class="contact-info-item" id="contact-github">
+                  <div class="contact-info-icon">💻</div>
+                  <div class="contact-info-detail">
+                    <strong>GitHub</strong>
+                    <span>github.com/mzahir</span>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="social-links" id="social-links">
+                <h4>Ikuti Saya</h4>
+                <div class="social-icons">
+                  <a
+                    href="https://www.dicoding.com/users/mzahir"
+                    class="social-icon"
+                    id="social-dicoding"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Kunjungi profil Dicoding Muntazier Zahirudin Halim"
+                    title="Dicoding"
+                    >🎓</a
+                  >
+                  <a
+                    href="#"
+                    class="social-icon"
+                    id="social-github"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Kunjungi profil GitHub Muntazier Zahirudin Halim"
+                    title="GitHub"
+                    >💻</a
+                  >
+                  <a
+                    href="#"
+                    class="social-icon"
+                    id="social-linkedin"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Kunjungi profil LinkedIn Muntazier Zahirudin Halim"
+                    title="LinkedIn"
+                    >🔗</a
+                  >
+                  <a
+                    href="#"
+                    class="social-icon"
+                    id="social-instagram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Kunjungi profil Instagram Muntazier Zahirudin Halim"
+                    title="Instagram"
+                    >📸</a
+                  >
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="logo">
+              <span class="logo-bracket">&lt;</span>MZ<span class="logo-bracket">/&gt;</span>
+            </div>
+            <p>Muntazier Zahirudin Halim — Web Developer</p>
+          </div>
+          <nav class="footer-nav" aria-label="Navigasi Footer">
+            <ul class="footer-nav-list">
+              <li><a href="#beranda" class="footer-link">Beranda</a></li>
+              <li><a href="#tentang" class="footer-link">Tentang</a></li>
+              <li><a href="#proyek" class="footer-link">Proyek</a></li>
+              <li><a href="#keahlian" class="footer-link">Keahlian</a></li>
+              <li><a href="#kontak" class="footer-link">Kontak</a></li>
+              <li>
+                <a
+                  href="https://www.dicoding.com/users/mzahir"
+                  class="footer-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Dicoding</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Muntazier Zahirudin Halim. Dibuat dengan ❤️ menggunakan HTML, CSS & JavaScript.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+  </body>
+</html>
